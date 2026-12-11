@@ -12,5 +12,6 @@ provider "aws" {
 }
 
 resource "aws_s3_bucket" "acceptance_observability" {
-  bucket_prefix = "infralint-plan-obs-"
+  bucket_prefix       = "infralint-plan-obs-"
+  this_argument_does_not_exist = true
 }
